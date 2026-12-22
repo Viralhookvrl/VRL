@@ -3,7 +3,7 @@
   "chainId": 1,
   "contractAddress": "0xA14eDfD52357Bf7DF3a21C66F667d2e15Cc950a1",
   "deployBlock": 26049550,
-  "lastProcessedBlock": 26684585,
+  "lastProcessedBlock": 26686868,
   "revision": 192,
   "genome": "0x713e768708b5027fadaa6de6f656dbc31199acd57fc6a6b56a1b95fe4d0e8652",
   "strainCode": "VRL-713E-7687",
@@ -12,6 +12,6 @@
   "immuneHosts": 0,
   "totalTransmissions": 19,
   "hook": "0x7259D1e4992f691bcC0Df86bC4d7D2F2885660cC",
-  "lastProcessedBlockHash": "0x0bd35e82e3f7257a68fcc2085b7905482fa835c38ed0cf42ffade7ee48726ee5",
-  "updatedAt": "2026-12-22T07:59:36.417Z"
+  "lastProcessedBlockHash": "0x236153507b9f59c45d18627a94a46c058acc0adf6f6a4a529f2af9702274bbf5",
+  "updatedAt": "2026-12-22T15:36:42.853Z"
 }
